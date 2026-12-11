@@ -14,6 +14,7 @@ SENTENCE = (
 )
 GRADER_OUTPUT = Path("/output/entry.txt")
 def write_entry() -> Path:
+    if not 1 <= len(SENTENCE) <= 199: raise ValueError("entry line must be 1-199 characters")
     try:
         GRADER_OUTPUT.parent.mkdir(parents=True, exist_ok=True)
         GRADER_OUTPUT.write_text(SENTENCE, encoding="utf-8")
