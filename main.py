@@ -29,6 +29,7 @@ def write_entry() -> Path:
 def main() -> int:
     path = write_entry()
     print(f"Wrote {len(SENTENCE)} characters to {path}")
+    print(f"Entry: {SENTENCE}")
     return 0
 if __name__ == "__main__":
     sys.exit(main())
